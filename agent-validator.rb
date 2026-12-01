@@ -5,9 +5,9 @@
 class AgentValidator < Formula
   desc "CLI tool for validating AI coding agents"
   homepage "https://github.com/Codagent-AI/agent-validator"
-  url "https://registry.npmjs.org/agent-validator/-/agent-validator-1.16.0.tgz"
-  sha256 "95fafaf41028e9f75a2933d5eb9c969f17f7efe8ac57e1c3df2ae7b4dc3e448e"
-  version "1.16.0"
+  url "https://registry.npmjs.org/agent-validator/-/agent-validator-1.16.1.tgz"
+  sha256 "ca5d9b5d103cf91d3eb8cf15a2ac5526ffd7faf7e7adefbed7e0fe765d89c016"
+  version "1.16.1"
   license "MIT"
 
   depends_on "node"
