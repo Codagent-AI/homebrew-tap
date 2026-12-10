@@ -30,6 +30,9 @@ cask "agent-runner" do
   livecheck do
     skip "Auto-generated on release."
   end
+
+  deprecate! date: "2026-12-10", because: "is no longer under active development (see https://codagent.dev/agent-runner)"
+
   depends_on formula: [
       "agent-plugin",
       "agent-validator",
